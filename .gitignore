@@ -1,0 +1,22 @@
+buid/
+build/
+*.obj
+*.exe
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.idb
+*.ipch
+*.aps
+*.opt
+*.sbr
+*.suo
+.vs/
+CMakeCache.txt
+CMakeFiles/
+# Large files
+*.mp4
+*.onnx

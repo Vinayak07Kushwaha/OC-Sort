@@ -1,0 +1,21 @@
+
+
+---------- How to run OC_SORT_CPP -------------
+===============================================
+===============================================
+
+
+1. Place the main.cpp and Cmake.List file inside OC_sort_cpp gihub folder
+
+2.set the environment variable to make it easy to reference the ONNX Runtime files during compilation.
+onnxruntime-linux-x64-gpu-1.18.1
+
+3. Use below command for execution.
+
+rm -rf build CMakeCache.txt CMakeFiles
+export ONNXRUNTIME_ROOT=/home/sudhir/local/onnxruntime-linux-x64-gpu-1.18.1
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j$(nproc)
+Note:if it fails run again
+cmake --build build -j$(nproc)
+LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH ./build/live_ocsort_tracker
